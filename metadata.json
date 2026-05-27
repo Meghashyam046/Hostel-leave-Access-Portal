@@ -1,0 +1,6 @@
+{
+  "name": "Hostel Leave Approval Portal",
+  "description": "A centralized management portal for student leave requests, warden reviews, and hostel administration tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
